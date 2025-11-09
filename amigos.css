@@ -1,0 +1,215 @@
+* {
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300px;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #1e1e1e;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.menu {
+  width: 220px;
+  background-color: #fff;
+  border-right: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10px;
+}
+
+.menu-superior {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu-inferior{
+  width: 100%;
+  padding: 14px; 
+  font-size: 16px; 
+  border-radius: 10px;
+}
+
+.menu h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.menu button {
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu button:hover {
+  background-color: #ccc;
+}
+
+.menu button.ativo {
+  background-color: #444;
+  color: white;
+}
+
+.icone {
+  width: 20px;
+  height: 20px;
+}
+
+.lista-amigos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+  border-right: 1px solid #ccc;
+  padding: 20px;
+}
+
+.topo-lista {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.topo-lista input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.topo-lista .filtro {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.topo-lista .filtro:hover {
+  background-color: #ccc;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #d9d9d9;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background-color: #bfbfbf;
+}
+
+.card.ativo {
+  background-color: #444;
+  color: white;
+}
+
+.card .foto {
+  width: 32px;
+  height: 32px;
+  background-color: #aaa;
+  border-radius: 50%;
+}
+
+.chat {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+}
+
+.topo-chat {
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+  font-weight: bold;
+}
+
+.mensagens {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mensagem {
+  max-width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  line-height: 1.4;
+}
+
+.recebida {
+  background-color: #e0e0e0;
+  align-self: flex-start;
+}
+
+.enviada {
+  background-color: #444;
+  color: white;
+  align-self: flex-end;
+}
+
+.entrada-mensagem {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background-color: #f8f8f8;
+}
+
+.entrada-mensagem input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.entrada-mensagem button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #444;
+  color: white;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.entrada-mensagem button:hover {
+  background-color: #333;
+}

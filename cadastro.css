@@ -1,0 +1,59 @@
+* {
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300px;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(180deg, #001a4d, #003380, #0047b3);
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    width: 800px;
+    height: 600px;
+    background-color: rgba(0, 0, 0, 0.534);
+    margin: 10% auto;
+    border-radius: 30px;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+main h2{
+    margin: auto;
+    color: white;
+}
+
+main input{
+    width: 400px;
+    height: 40px;
+    border-radius: 15px;
+    margin: 10px auto;
+    padding: 0 0 0 10px;
+}
+
+main button{
+    width: 100px;
+    height: 45px;
+    margin: 10px 150px;
+    border-radius: 15px;
+    color: rgb(253, 247, 247);
+    border: none;
+    background-color: #ffffff1f;
+}
+
+p{
+    color: white;
+}

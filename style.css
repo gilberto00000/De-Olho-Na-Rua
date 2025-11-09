@@ -1,0 +1,237 @@
+* {
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300px;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 10px;
+}
+
+.icons {
+    padding-right: 15px;
+}
+
+#notify {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    background-color: white;
+    transition: 0.3s;
+}
+
+#notify img {
+    display: flex;
+    align-content: center;
+    height: 25px;
+    margin-left: 13%;
+}
+
+#options img {
+    display: flex;
+    align-content: center;
+    height: 25px;
+    margin-left: 38%;
+}
+
+#options {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    background-color: white;
+    transition: 0.3s;
+}
+
+#options:hover {
+    background-color: #a3a3a3;
+    border-radius: 15%;
+    transition: 0.3s;
+}
+
+#notify:hover {
+    background-color: #a3a3a3;
+    border-radius: 15%;
+    transition: 0.3s;
+}
+
+.container {
+    display: flex;
+}
+
+.barralat {
+    margin: 0 0px 0 10px;
+    padding: 0 10px 0 0;
+    border-right: 1px solid black;
+    height: 100vh;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 15px;
+}
+
+#botao {
+    display: flex;
+    align-items: center;
+    width: 242px;
+    height: 62px;
+    border-radius: 30px;
+    border: 0;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: #D9D9D9;
+    transition: 0.3s;
+}
+
+#botao:hover {
+    transition: 0.2s;
+    background-color: #a3a3a3;
+    height: 65px;
+    width: 242px;
+    font-size: 19px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#botao p {
+    padding-top: 8px;
+}
+
+.icones {
+    padding: 0px 10px 0 20px;
+    width: 40px;
+    height: 40px;
+}
+
+footer {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-content: start;
+}
+
+#dropdown-options {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 90px;
+    z-index: 1;
+    border-radius: 10px;
+    border: 0.5px solid #a3a3a3;
+}
+
+#dropdown-options button {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    min-width: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #D9D9D9;
+    border: none;
+    padding: auto;
+    margin: 10px auto;
+
+}
+
+#dropdown-options button:hover {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    min-width: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #a3a3a3;
+    border: none;
+    padding: auto;
+    margin: 10px auto;
+    transition: 0.4ms;
+}
+#barrapes {
+    font-size: 20px;
+    margin-top: 39px;
+    margin-left: 40px;
+    width: 80%;
+    max-width: 8000px;
+    min-width: 400px;
+    background-color: #D9D9D9;
+    background-image: url(iconamoon--search-thin.png);
+    background-size: 30px;
+    padding-left: 100px;
+    background-position: 10px center;
+    background-repeat: no-repeat;
+    height: 48px;
+    border-radius: 150px;
+    border: 1px solid #6C5A5A;
+}
+
+.filtro-btn {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M11.36 20.213L9 21v-8.5L4.52 7.572A2 2 0 0 1 4 6.227V4h16v2.172a2 2 0 0 1-.586 1.414L15 12m0 6a3 3 0 1 0 6 0a3 3 0 1 0-6 0m5.2 2.2L22 22'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    width: 172px;
+    height: 48px;
+    border-radius: 150px;
+    background-color: #D9D9D9;
+    border: 1px solid #6C5A5A;
+}
+
+.roll {
+    flex: 1;
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.grupos {
+    margin-left: 40px;
+    margin-top: 30px;
+    width: 94px;
+    height: 94px;
+    border-radius: 100%;
+    background-image: url(https://www.destinoparaiba.pb.gov.br/wp-content/uploads/2021/09/DJI_0153.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 150%;
+    border: 1px solid gray;
+}
+
+#post{
+    width: 60%;
+    height: 600px;
+    background-color: #6C5A5A;
+    border-radius: 20px;
+    margin: 30px 10%;
+    text-align: center;
+    color: white
+}
+
+
+#barrapes:hover {
+    background-color: #ebebeb;
+}
+
+.filtro-btn:hover {
+    background-color: #a3a3a3;
+}
+

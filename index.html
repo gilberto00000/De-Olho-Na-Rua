@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Login</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="left">
+      <h2>BEM VINDO</h2>
+      <p><strong>Novo login</strong></p>
+      <button class="btn" id="cad">Criar conta</button>
+
+      <div class="social">
+        <i class="fa-regular fa-envelope"></i>
+        <i class="fa-brands fa-telegram"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+      </div>
+    </div>
+
+    <div class="divider">
+      <span>⇄</span>
+    </div>
+
+    <div class="right">
+      <h2>FAÇA LOGIN</h2>
+
+      <form id="formLogin">
+        <div class="input-box">
+          <i class="fa-solid fa-at"></i>
+          <input type="email" id="email" name="email" placeholder="E-mail" required>
+        </div>
+
+        <div class="input-box">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" id="senha" name="senha" placeholder="Senha" required minlength="4"
+            title="A senha deve conter pelo menos 4 caracteres.">
+        </div>
+
+        <a href="home.html">
+        </a>
+        <button class="btn-dark" type="submit">Entrar</button>
+      </form>
+
+      <div class="social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+      </div>
+    </div>
+  </div>
+  <script src="login.js"></script>
+  <script src="./js/login.js"></script>
+  
+  
+</body>
+
+</html>
