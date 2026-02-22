@@ -1,0 +1,248 @@
+* {
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300px;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 10px;
+}
+
+.icons {
+    padding-right: 15px;
+}
+
+#notify {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    background-color: white;
+    transition: 0.3s;
+}
+
+#notify img {
+    display: flex;
+    align-content: center;
+    height: 25px;
+    margin-left: 13%;
+}
+
+#options img {
+    display: flex;
+    align-content: center;
+    height: 25px;
+    margin-left: 38%;
+}
+
+#options {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    background-color: white;
+    transition: 0.3s;
+}
+
+#options:hover {
+    background-color: #a3a3a3;
+    border-radius: 15%;
+    transition: 0.3s;
+}
+
+#notify:hover {
+    background-color: #a3a3a3;
+    border-radius: 15%;
+    transition: 0.3s;
+}
+
+#dropdown-options {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 90px;
+    z-index: 1;
+    border-radius: 10px;
+    border: 0.5px solid #a3a3a3;
+}
+
+#dropdown-options button {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    min-width: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #D9D9D9;
+    border: none;
+    padding: auto;
+    margin: 10px auto;
+
+}
+
+#dropdown-options button:hover {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    min-width: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #a3a3a3;
+    border: none;
+    padding: auto;
+    margin: 10px auto;
+    transition: 0.4ms;
+}
+
+.container {
+    display: flex;
+}
+
+.barralat {
+    margin: 0 0px 0 10px;
+    padding: 0 10px 0 0;
+    border-right: 1px solid black;
+    height: 100vh;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 15px;
+}
+
+#botao {
+    display: flex;
+    align-items: center;
+    width: 242px;
+    height: 62px;
+    border-radius: 30px;
+    border: 0;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: #D9D9D9;
+    transition: 0.3s;
+}
+
+.icones {
+    padding: 0px 10px 0 20px;
+    width: 40px;
+    height: 40px;
+}
+
+footer {
+    margin-top: 20px;
+}
+
+.config {
+    margin-top: 20px;
+}
+
+.busca {
+    width: 350%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #f5f5f5;
+    font-size: 14px;
+    margin-bottom: 30px;
+    margin-top: 21px;
+    margin-left: 15%;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 22px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 300%;
+    margin-bottom: 12px;
+    margin-left: 15%;
+    text-decoration: none;
+}
+
+.item:hover {
+    background-color: #f5f5f5;
+}
+
+.painel-direita {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-left: 40%;
+    padding-top: 20px;
+}
+
+.linha {
+    width: 1px;
+    height: 100vh;
+    background-color: #dcdcdc;
+}
+
+.conteudo-direita {
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo-direita {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.opcoes-direita {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item-direita {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 22px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 160%;
+    text-decoration: none;
+}
+
+.item-direita:hover {
+    background-color: #f5f5f5;
+}

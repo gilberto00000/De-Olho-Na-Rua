@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="/css/perfil.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanchenjunga:wght@400;500;600;700&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&display=swap');
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>de olho na rua</h1>
+        <div class="icons">
+            <button id="notify">
+                <img class="icons" src="/src/notify.png" alt="">
+            </button>
+            <button id="options">
+                <img class="icons" src="/src/options.png" alt="">
+            </button>
+            <div id="dropdown-options" class="dropdown-content">
+                <button id="config">Opções</button>
+                <button id="logout">Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="barralat">
+            <aside>
+                <button id="botao" class="home">
+                    <img class="icones" src="/src/1.png" alt="">
+                    <p>Página Inicial</p>
+                </button>
+                <button id="botao" class="feeds">
+                    <img class="icones" src="/src/2.png" alt="">
+                    <p>Feeds</p>
+                </button>
+                <button id="botao" class="videos">
+                    <img class="icones" src="/src/3.png" alt="">
+                    <p>Vídeos</p>
+                </button>
+                <button id="botao" class="amigos">
+                    <img class="icones" src="/src/4.png" alt="">
+                    <p>Amigos</p>
+                </button>
+                <button id="botao" class="grupos">
+                    <img class="icones" src="/src/5.png" alt="">
+                    <p>Grupos</p>
+                </button>
+            </aside>
+            <footer>
+                <button id="botao" class="perfil" style="background-color: #5D5D5D; height: 65px; font-size: 20px;"
+                    alt="">
+                    <img class="icones" src="/src/6.png">
+                    <p>Perfil</p>
+                </button>
+            </footer>
+        </div>
+        <section>
+            <nav>
+                <div style="display: flex; align-items: center;">
+
+                    <button class="foto"></button>
+
+                    <div style="display: flex; flex-direction: column; margin-left: 10px;">
+                        <h2 class="fonts" style="margin: 0;">eu.xand</h2>
+                        <p style="margin: 0; font-size: 12px; color: gray;">nomeUsuario/p>
+
+                    </div>
+                </div>
+
+                <div class="galeria">
+                    <img src="https://www.jornalcruzeiro.com.br/_midias/jpg/2021/12/23/buraco_na_rua-831589.jpg"
+                        alt="post 1">
+                    <img src="https://www.cartacapital.com.br/wp-content/uploads/2019/05/buraco-itaquera.jpg"
+                        alt="post 2">
+                    <img src="https://ogimg.infoglobo.com.br/in/23404012-732-5a9/FT1086A/buraco_pedroteixeira.jpg"
+                        alt="post 3">
+                </div>
+
+                <div class="posts-header">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4211/4211763.png" alt="Adicionar post"
+                        class="add-post">
+                </div>
+
+
+            </nav>
+        </section>
+
+    </div>
+    <script>
+        const nome = localStorage.getItem("nomeUsuario");
+
+        if (nome) {
+            document.querySelector("h2.fonts").textContent = nome;
+            document.querySelector("nav p").textContent = nome;
+        }
+    </script>
+    <script src="/js/script.js"></script>
+    <script src="/js/logout.js"></script>
+</body>
+
+</html>

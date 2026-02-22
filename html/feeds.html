@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feeds - De Olho na Rua</title>
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/feeds.css">
+</head>
+
+<body>
+    <header>
+        <h1>de olho na rua</h1>
+        <div class="icons">
+            <button id="notify">
+                <img class="icons" src="/src/notify.png" alt="">
+            </button>
+            <button id="options">
+                <img class="icons" src="/src/options.png" alt="">
+            </button>
+            <div id="dropdown-options" class="dropdown-content">
+                <button id="config">Opções</button>
+                <button id="logout">Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="barralat">
+            <aside>
+                <button id="botao" class="home" >
+                    <img class="icones" src="/src/1.png" alt="">
+                    <p>Página Inicial</p>
+                </button>
+                <button id="botao" class="feeds" style="background-color: #5D5D5D; height: 65px; font-size: 20px;">
+                    <img class="icones" src="/src/2.png" alt="">
+                    <p>Feeds</p>
+                </button>
+                <button id="botao" class="videos" >
+                    <img class="icones" src="/src/3.png" alt="">
+                    <p>Vídeos</p>
+                </button>
+                <button id="botao" class="amigos">
+                    <img class="icones" src="/src/4.png" alt="">
+                    <p>Amigos</p>
+                </button>
+                <button id="botao" class="grupos">
+                    <img class="icones" src="/src/5.png" alt="">
+                    <p>Grupos</p>
+                </button>
+            </aside>
+            <footer>
+                <button id="botao" class="perfil">
+                    <img class="icones" src="/src/6.png">
+                    <p>Perfil</p>
+                </button>
+            </footer>
+        </div>
+
+        <main class="feed-content">
+            <div class="story-container">
+                <div class="criar-post">
+                    <img src="/src/6.png" alt="Perfil" class="user-avatar">
+                    <input type="text" placeholder="No que você está pensando?">
+                </div>
+            </div>
+
+            <div class="posts-list">
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="/src/4.png" alt="User" class="user-avatar">
+                        <div class="user-info">
+                            <h3>João Silva</h3>
+                            <span>Há 2 horas</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <p>O trânsito na avenida principal está complicado hoje! 🚗🚦</p>
+                    </div>
+                    <div class="post-actions">
+                        <button>Curtir</button>
+                        <button>Comentar</button>
+                        <button>Compartilhar</button>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="/src/5.png" alt="User" class="user-avatar">
+                        <div class="user-info">
+                            <h3>Maria Oliveira</h3>
+                            <span>Há 5 horas</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <p>Alguém viu meu gatinho? 🐱</p>
+                        <div style="width: 100%; height: 200px; background-color: #6C5A5A; margin-top: 10px; border-radius: 10px;"></div>
+                    </div>
+                    <div class="post-actions">
+                        <button>Curtir</button>
+                        <button>Comentar</button>
+                        <button>Compartilhar</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/logout.js"></script>
+</body>
+</html>

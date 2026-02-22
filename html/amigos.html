@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigos</title>
+    <link rel="stylesheet" href="/css/amigos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>de olho na rua</h1>
+        <div class="icons">
+            <button id="notify">
+                <img class="icons" src="/src/notify.png" alt="">
+            </button>
+            <button id="options">
+                <img class="icons" src="/src/options.png" alt="">
+            </button>
+            <div id="dropdown-options" class="dropdown-content">
+                <button id="config">Opções</button>
+                <button id="logout">Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="barralat">
+            <aside>
+                <button id="botao" class="home">
+                    <img class="icones" src="/src/1.png" alt="">
+                    <p>Página Inicial</p>
+                </button>
+                <button id="botao" class="feeds">
+                    <img class="icones" src="/src/2.png" alt="">
+                    <p>Feeds</p>
+                </button>
+                <button id="botao" class="videos">
+                    <img class="icones" src="/src/3.png" alt="">
+                    <p>Vídeos</p>
+                </button>
+                <button id="botao" class="amigos" style="background-color: #5D5D5D; height: 65px; font-size: 20px;" >
+                    <img class="icones" src="/src/4.png" alt="">
+                    <p>Amigos</p>
+                </button>
+                <button id="botao" class="grupos">
+                    <img class="icones" src="/src/5.png" alt="">
+                    <p>Grupos</p>
+                </button>
+            </aside>
+            <footer>
+                <button id="botao" class="perfil">
+                    <img class="icones" src="/src/6.png">
+                    <p>Perfil</p>
+                </button>
+            </footer>
+        </div>
+
+        <section class="lista-amigos">
+            <div class="topo-lista">
+                <input type="text" placeholder="Pesquisar amigos...">
+                <button class="filtro">Filtros</button>
+            </div>
+
+            <div class="cards">
+                <div class="card ativo">
+                    <span class="foto"></span>
+                    <p>Usuario12</p>
+                </div>
+                <div class="card">
+                    <span class="foto"></span>
+                    <p>Usuario1</p>
+                </div>
+                <div class="card">
+                    <span class="foto"></span>
+                    <p>Usuario14</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="chat">
+            <div class="topo-chat">
+                <p>Usuario12</p>
+            </div>
+
+            <div class="mensagens" id="messages">
+                <div class="mensagem recebida">
+                    <p>Oi</p>
+                </div>
+                <div class="mensagem enviada">
+                    <p>OI!</p>
+                </div>
+            </div>
+
+            <div class="entrada-mensagem">
+                <input type="text" id="msgInput" placeholder="Digite uma mensagem...">
+                <button id="sendBtn">Enviar</button>
+            </div>
+        </section>
+    </div>
+
+
+    <script src="/js/amigos.js"></script>
+    <script src="/js/script.js"></script>
+    <script src="/js/chat.js"></script>
+
+</body>
+
+</html>

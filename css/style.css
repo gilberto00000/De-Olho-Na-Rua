@@ -69,6 +69,46 @@ header {
     transition: 0.3s;
 }
 
+#dropdown-options {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 90px;
+    z-index: 1;
+    border-radius: 10px;
+    border: 0.5px solid #a3a3a3;
+}
+
+#dropdown-options button {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    min-width: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #D9D9D9;
+    border: none;
+    padding: auto;
+    margin: 10px auto;
+
+}
+
+#dropdown-options button:hover {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    min-width: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #a3a3a3;
+    border: none;
+    padding: auto;
+    margin: 10px auto;
+    transition: 0.4ms;
+}
+
 .container {
     display: flex;
 }
@@ -129,42 +169,37 @@ footer {
     align-content: start;
 }
 
-#dropdown-options {
-    display: none;
-    position: absolute;
-    background-color: white;
-    min-width: 90px;
-    z-index: 1;
-    border-radius: 10px;
-    border: 0.5px solid #a3a3a3;
+.roll {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow-y: auto;
+    height: 100vh;
 }
 
-#dropdown-options button {
-    color: black;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-    min-width: 80px;
-    margin-top: 30px;
-    border-radius: 10px;
-    background-color: #D9D9D9;
-    border: none;
-    padding: auto;
-    margin: 10px auto;
-
-}
-
-#dropdown-options button:hover {
-    color: black;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-    min-width: 80px;
-    margin-top: 30px;
-    border-radius: 10px;
+#post {
+    width: 65%;
+    height: 550px;
+    border-radius: 30px;
     background-color: #a3a3a3;
-    border: none;
-    padding: auto;
-    margin: 10px auto;
-    transition: 0.4ms;
+    margin: 40px auto 40px 100px;
+    padding: 0 0 0 0;
+}
+nav{
+    margin: 30px auto auto auto;
+    width: 100%;
+}
+#barrapes{
+    margin: auto auto auto 40px;
+    width: 70%;
+    height: 40px;
+    border-radius: 15px;
+    border:0.3px solid #a3a3a3;
+}
+
+.filtro-btn{
+    width: 20%;
+    height: 40px;
+    border-radius: 15px;
+    border:0.3px solid #a3a3a3;
 }

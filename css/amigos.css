@@ -168,57 +168,177 @@ footer {
     margin: 10px auto;
     transition: 0.4ms;
 }
-#barrapes{
-    font-size: 20px;
-    margin-top: 39px;
-    margin-left: 40px;
-    width: 65%;
-    max-width: 8000px;
-    min-width: 400px;
-    background-color: #D9D9D9;
-    background-image: url(iconamoon--search-thin.png);
-    background-size: 30px;
-    padding-left: 100px;
-    background-position: 10px center ;
-    background-repeat: no-repeat;
-    height: 48px;
-    border-radius: 150px;
-    border: 1px solid #6C5A5A;
+.menu button:hover {
+  background-color: #ccc;
 }
 
-.filtro-btn{
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M11.36 20.213L9 21v-8.5L4.52 7.572A2 2 0 0 1 4 6.227V4h16v2.172a2 2 0 0 1-.586 1.414L15 12m0 6a3 3 0 1 0 6 0a3 3 0 1 0-6 0m5.2 2.2L22 22'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: 10px center;
-    width: 172px;
-    height: 48px;
-    border-radius: 150px;
-    background-color: #D9D9D9;
-    border: 1px solid #6C5A5A;
-}
-section{
-    flex: 1;
+.menu button.ativo {
+  background-color: #444;
+  color: white;
 }
 
-.foto{
-    margin-left: 140px;
-    margin-top: 100px;
-    width: 134px;
-    height: 134px;
-    border-radius: 100%;
-    background-image: url(https://img.genial.ly/641b4a49bdcdba0018ca12c1/a34c27c3-c76b-4ff6-baa1-80d8b44ffd95.png);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 150%;
-    border: 1px solid gray;
+.icone {
+  width: 20px;
+  height: 20px;
 }
 
-
-#barrapes:hover{
-    background-color:#ebebeb;
+.lista-amigos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+  border-right: 1px solid #ccc;
+  padding: 20px;
 }
 
-.filtro-btn:hover{
-    background-color: #a3a3a3;
-
+.topo-lista {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
 }
+
+.topo-lista input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.topo-lista .filtro {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.topo-lista .filtro:hover {
+  background-color: #ccc;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #d9d9d9;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background-color: #bfbfbf;
+}
+
+.card.ativo {
+  background-color: #444;
+  color: white;
+}
+
+.card .foto {
+  width: 32px;
+  height: 32px;
+  background-color: #aaa;
+  border-radius: 50%;
+}
+
+.chat {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+}
+
+.topo-chat {
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+  font-weight: bold;
+}
+
+.mensagens {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mensagem {
+  max-width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  line-height: 1.4;
+}
+
+.recebida {
+  background-color: #e0e0e0;
+  align-self: flex-start;
+}
+
+.enviada {
+  background-color: #444;
+  color: white;
+  align-self: flex-end;
+}
+
+.entrada-mensagem {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background-color: #f8f8f8;
+}
+
+.entrada-mensagem input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.entrada-mensagem button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #444;
+  color: white;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.entrada-mensagem button:hover {
+  background-color: #333;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 70px); 
+}
+
+#chat {
+    width: 300px;
+    height: 400px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.message {
+    background: #e1e1e1;
+    padding: 8px 12px;
+    margin: 6px 0;
+    border-radius: 8px;
+    max-width: 80%;
+}
+

@@ -1,6 +1,6 @@
 document.getElementById("logout").addEventListener('click', function(e){
     e.preventDefault();
-    window.location.href = "index.html";
+    window.location.href = "login.html";
 })
 
 document.querySelectorAll(".home").forEach(el => {
@@ -39,6 +39,7 @@ document.querySelectorAll(".perfil").forEach(el => {
         window.location.href = "perfil.html";
     });
 });
+
 
 
 

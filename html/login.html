@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Olho Na Rua</title>
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+    <div class="wrapper" id="formWrapper">
+        <div class="form-container login">
+            <h2>Entrar</h2>
+            <form id="formLogin">
+                <p>Email</p>
+                <input type="email" placeholder="Email" id="email" required>
+                <p>Senha</p>
+                <div class="escondersenha">
+                    <input type="password" placeholder="Senha" id="senha" required>
+                    <img src="/src/zoifechado.png" class="toggle-password" alt="Mostrar senha">
+                </div>
+                <div class="forgot-password" tabindex="0">Esqueceu a senha?</div>
+                <button type="submit" class="submit-btn">Entrar</button>
+            </form>
+        </div>
+        <div class="form-container cad">
+            <h2>Cadastre-se</h2>
+            <form id="formCadastro">
+                <input type="text" placeholder="Nome" id="nome" required>
+                <input type="email" placeholder="Email" id="email" required>
+                <div class="escondersenha">
+                    <input type="password" placeholder="Senha" id="senha" required>
+                    <img src="/src/zoifechado.png" class="toggle-password" alt="Mostrar senha">
+                </div>
+
+                <label class="accept-terms">
+                    <input type="checkbox" required>Eu aceito os termos e condições
+                </label>
+                <button type="submit" class="submit-btn">Cadastrar</button>
+            </form>
+        </div>
+        <div class="toggle-container">
+            <h2 id="toggleHeading">Não tem uma conta?</h2>
+            <p id="toggleText">Cadastre-se para começar!</p>
+            <button class="switch-btn" id="toggleBtn">Cadastre-se</button>
+            
+        </div>
+    </div>
+    <script>
+        const wrapper = document.getElementById('formWrapper');
+        const toggleBtn = document.getElementById('toggleBtn');
+        const toggleHeading = document.getElementById('toggleHeading')
+        const toggleText = document.getElementById('toggleText');
+
+        toggleBtn.addEventListener('click', () => {
+            wrapper.classList.toggle('active');
+
+            if(wrapper.classList.contains('active')){
+                toggleHeading.textContent = "Já tem uma conta?";
+                toggleText.textContent = "Entre com sua conta!";
+                toggleBtn.textContent = "Entrar"
+            }else{
+                toggleHeading.textContent = "Não tem uma conta?";
+                toggleText.textContent = "Cadastre-se para começar!";
+                toggleBtn.textContent = "Cadastre-se";
+            }
+        });
+
+        document.querySelectorAll('.toggle-password').forEach(icon => {
+        icon.addEventListener('click', () => {
+            const input = icon.previousElementSibling;
+
+            if (input.type === "password") {
+                input.type = "text";
+                icon.src = "/src/zoiaberto.png";   // fecha o olho
+            } else {
+                input.type = "password";
+                icon.src = "/src/zoifechado.png";       // abre o olho
+            }
+        });
+    });
+    </script>
+    <script src="/js/login.js"></script>
+    <script src="/js/cadastro.js"></script>
+</body>
+</html>

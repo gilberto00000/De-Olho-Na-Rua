@@ -9,3 +9,4 @@ document.querySelectorAll("#config").forEach(el => {
         window.location.href = "config.html";
     });
 });
+
